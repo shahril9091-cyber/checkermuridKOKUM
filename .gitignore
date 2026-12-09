@@ -1,0 +1,4 @@
+﻿# Kod Apps Script dipasang terus dalam akaun Google, tidak perlu di Vercel (mengandungi emel admin)
+appscript/
+# Salinan lama
+index.backup.html
